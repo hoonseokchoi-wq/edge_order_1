@@ -1,0 +1,21 @@
+{
+  "appId": "com.edge.purchase-order",
+  "productName": "엣지 발주 프로그램",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "signAndEditExecutable": false
+  }
+}

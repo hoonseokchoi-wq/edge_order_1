@@ -1,0 +1,6 @@
+@echo off
+echo 이전 빌드 파일 삭제 중...
+rmdir /s /q release
+timeout /t 2 /nobreak >nul
+echo 새로 빌드 시작...
+npm run electron:build
